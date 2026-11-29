@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 #
-# typr installer
 #
 #   curl -fsSL https://github.com/rajawatsid/typr_bashed/releases/latest/download/install.sh | bash
 #
