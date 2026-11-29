@@ -6,7 +6,7 @@ I think it should make it so that the user can type from a random assortment of 
 
 first we will make a set word and then it should type using that.
 
-Got the word list using:
+Got the word list using: (it does not contain cuss words of any sort)
 ```
 curl -L https://raw.githubusercontent.com/first20hours/google-10000-english/master/google-10000-english-no-swears.txt \
     -o words/english.txt
@@ -16,3 +16,4 @@ curl -L https://raw.githubusercontent.com/first20hours/google-10000-english/mast
 ```
 curl -fsSL https://github.com/rajawatsid/typr_bashed/releases/latest/download/install.sh | bash
 ```
+
